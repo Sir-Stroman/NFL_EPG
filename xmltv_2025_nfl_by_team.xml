@@ -1,0 +1,3515 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="nfl-ops-schedule-to-xmltv">
+  <channel id="nfl.ARI">
+    <display-name lang="en">Arizona Cardinals (ARI)</display-name>
+  </channel>
+  <channel id="nfl.ATL">
+    <display-name lang="en">Atlanta Falcons (ATL)</display-name>
+  </channel>
+  <channel id="nfl.BAL">
+    <display-name lang="en">Baltimore Ravens (BAL)</display-name>
+  </channel>
+  <channel id="nfl.BUF">
+    <display-name lang="en">Buffalo Bills (BUF)</display-name>
+  </channel>
+  <channel id="nfl.CAR">
+    <display-name lang="en">Carolina Panthers (CAR)</display-name>
+  </channel>
+  <channel id="nfl.CHI">
+    <display-name lang="en">Chicago Bears (CHI)</display-name>
+  </channel>
+  <channel id="nfl.CIN">
+    <display-name lang="en">Cincinnati Bengals (CIN)</display-name>
+  </channel>
+  <channel id="nfl.CLE">
+    <display-name lang="en">Cleveland Browns (CLE)</display-name>
+  </channel>
+  <channel id="nfl.DAL">
+    <display-name lang="en">Dallas Cowboys (DAL)</display-name>
+  </channel>
+  <channel id="nfl.DEN">
+    <display-name lang="en">Denver Broncos (DEN)</display-name>
+  </channel>
+  <channel id="nfl.DET">
+    <display-name lang="en">Detroit Lions (DET)</display-name>
+  </channel>
+  <channel id="nfl.GB">
+    <display-name lang="en">Green Bay Packers (GB)</display-name>
+  </channel>
+  <channel id="nfl.HOU">
+    <display-name lang="en">Houston Texans (HOU)</display-name>
+  </channel>
+  <channel id="nfl.IND">
+    <display-name lang="en">Indianapolis Colts (IND)</display-name>
+  </channel>
+  <channel id="nfl.JAX">
+    <display-name lang="en">Jacksonville Jaguars (JAX)</display-name>
+  </channel>
+  <channel id="nfl.KC">
+    <display-name lang="en">Kansas City Chiefs (KC)</display-name>
+  </channel>
+  <channel id="nfl.LAC">
+    <display-name lang="en">Los Angeles Chargers (LAC)</display-name>
+  </channel>
+  <channel id="nfl.LAR">
+    <display-name lang="en">Los Angeles Rams (LAR)</display-name>
+  </channel>
+  <channel id="nfl.LV">
+    <display-name lang="en">Las Vegas Raiders (LV)</display-name>
+  </channel>
+  <channel id="nfl.MIA">
+    <display-name lang="en">Miami Dolphins (MIA)</display-name>
+  </channel>
+  <channel id="nfl.MIN">
+    <display-name lang="en">Minnesota Vikings (MIN)</display-name>
+  </channel>
+  <channel id="nfl.NE">
+    <display-name lang="en">New England Patriots (NE)</display-name>
+  </channel>
+  <channel id="nfl.NO">
+    <display-name lang="en">New Orleans Saints (NO)</display-name>
+  </channel>
+  <channel id="nfl.NYG">
+    <display-name lang="en">New York Giants (NYG)</display-name>
+  </channel>
+  <channel id="nfl.NYJ">
+    <display-name lang="en">New York Jets (NYJ)</display-name>
+  </channel>
+  <channel id="nfl.PHI">
+    <display-name lang="en">Philadelphia Eagles (PHI)</display-name>
+  </channel>
+  <channel id="nfl.PIT">
+    <display-name lang="en">Pittsburgh Steelers (PIT)</display-name>
+  </channel>
+  <channel id="nfl.SEA">
+    <display-name lang="en">Seattle Seahawks (SEA)</display-name>
+  </channel>
+  <channel id="nfl.SF">
+    <display-name lang="en">San Francisco 49ers (SF)</display-name>
+  </channel>
+  <channel id="nfl.TB">
+    <display-name lang="en">Tampa Bay Buccaneers (TB)</display-name>
+  </channel>
+  <channel id="nfl.TEN">
+    <display-name lang="en">Tennessee Titans (TEN)</display-name>
+  </channel>
+  <channel id="nfl.WAS">
+    <display-name lang="en">Washington Commanders (WAS)</display-name>
+  </channel>
+  <programme start="20250904202000 -0400" stop="20250904235000 -0400" channel="nfl.DAL">
+    <title lang="en">Dallas Cowboys at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250904202000 -0400" stop="20250904235000 -0400" channel="nfl.PHI">
+    <title lang="en">Dallas Cowboys at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250905200000 -0400" stop="20250905233000 -0400" channel="nfl.KC">
+    <title lang="en">Kansas City Chiefs vs Los Angeles Chargers</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: YouTube | Neutral site: Sao Paulo</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250905200000 -0400" stop="20250905233000 -0400" channel="nfl.LAC">
+    <title lang="en">Kansas City Chiefs vs Los Angeles Chargers</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: YouTube | Neutral site: Sao Paulo</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Atlanta Falcons</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.ATL">
+    <title lang="en">Tampa Bay Buccaneers at Atlanta Falcons</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.CIN">
+    <title lang="en">Cincinnati Bengals at Cleveland Browns</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.CLE">
+    <title lang="en">Cincinnati Bengals at Cleveland Browns</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.MIA">
+    <title lang="en">Miami Dolphins at Indianapolis Colts</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.IND">
+    <title lang="en">Miami Dolphins at Indianapolis Colts</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.JAX">
+    <title lang="en">Carolina Panthers at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at New England Patriots</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.NE">
+    <title lang="en">Las Vegas Raiders at New England Patriots</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.ARI">
+    <title lang="en">Arizona Cardinals at New Orleans Saints</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.NO">
+    <title lang="en">Arizona Cardinals at New Orleans Saints</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at New York Jets</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.NYJ">
+    <title lang="en">Pittsburgh Steelers at New York Jets</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.NYG">
+    <title lang="en">New York Giants at Washington Commanders</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907130000 -0400" stop="20250907163000 -0400" channel="nfl.WAS">
+    <title lang="en">New York Giants at Washington Commanders</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907160500 -0400" stop="20250907193500 -0400" channel="nfl.TEN">
+    <title lang="en">Tennessee Titans at Denver Broncos</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907160500 -0400" stop="20250907193500 -0400" channel="nfl.DEN">
+    <title lang="en">Tennessee Titans at Denver Broncos</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907160500 -0400" stop="20250907193500 -0400" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at Seattle Seahawks</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907160500 -0400" stop="20250907193500 -0400" channel="nfl.SEA">
+    <title lang="en">San Francisco 49ers at Seattle Seahawks</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907162500 -0400" stop="20250907195500 -0400" channel="nfl.DET">
+    <title lang="en">Detroit Lions at Green Bay Packers</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907162500 -0400" stop="20250907195500 -0400" channel="nfl.GB">
+    <title lang="en">Detroit Lions at Green Bay Packers</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907162500 -0400" stop="20250907195500 -0400" channel="nfl.HOU">
+    <title lang="en">Houston Texans at Los Angeles Rams</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907162500 -0400" stop="20250907195500 -0400" channel="nfl.LAR">
+    <title lang="en">Houston Texans at Los Angeles Rams</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907202000 -0400" stop="20250907235000 -0400" channel="nfl.BAL">
+    <title lang="en">Baltimore Ravens at Buffalo Bills</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250907202000 -0400" stop="20250907235000 -0400" channel="nfl.BUF">
+    <title lang="en">Baltimore Ravens at Buffalo Bills</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250908201500 -0400" stop="20250908234500 -0400" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings at Chicago Bears</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: ABC/ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250908201500 -0400" stop="20250908234500 -0400" channel="nfl.CHI">
+    <title lang="en">Minnesota Vikings at Chicago Bears</title>
+    <sub-title lang="en">Week 1</sub-title>
+    <desc lang="en">Week 1 | TV: ABC/ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W01</episode-num>
+  </programme>
+  <programme start="20250911201500 -0400" stop="20250911234500 -0400" channel="nfl.WAS">
+    <title lang="en">Washington Commanders at Green Bay Packers</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250911201500 -0400" stop="20250911234500 -0400" channel="nfl.GB">
+    <title lang="en">Washington Commanders at Green Bay Packers</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.CLE">
+    <title lang="en">Cleveland Browns at Baltimore Ravens</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.BAL">
+    <title lang="en">Cleveland Browns at Baltimore Ravens</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.CIN">
+    <title lang="en">Jacksonville Jaguars at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.NYG">
+    <title lang="en">New York Giants at Dallas Cowboys</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.DAL">
+    <title lang="en">New York Giants at Dallas Cowboys</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Detroit Lions</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.DET">
+    <title lang="en">Chicago Bears at Detroit Lions</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.NE">
+    <title lang="en">New England Patriots at Miami Dolphins</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.MIA">
+    <title lang="en">New England Patriots at Miami Dolphins</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at New Orleans Saints</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.NO">
+    <title lang="en">San Francisco 49ers at New Orleans Saints</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at New York Jets</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.NYJ">
+    <title lang="en">Buffalo Bills at New York Jets</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.SEA">
+    <title lang="en">Seattle Seahawks at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.PIT">
+    <title lang="en">Seattle Seahawks at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at Tennessee Titans</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914130000 -0400" stop="20250914163000 -0400" channel="nfl.TEN">
+    <title lang="en">Los Angeles Rams at Tennessee Titans</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914160500 -0400" stop="20250914193500 -0400" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at Arizona Cardinals</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914160500 -0400" stop="20250914193500 -0400" channel="nfl.ARI">
+    <title lang="en">Carolina Panthers at Arizona Cardinals</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914160500 -0400" stop="20250914193500 -0400" channel="nfl.DEN">
+    <title lang="en">Denver Broncos at Indianapolis Colts</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914160500 -0400" stop="20250914193500 -0400" channel="nfl.IND">
+    <title lang="en">Denver Broncos at Indianapolis Colts</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914162500 -0400" stop="20250914195500 -0400" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914162500 -0400" stop="20250914195500 -0400" channel="nfl.KC">
+    <title lang="en">Philadelphia Eagles at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914202000 -0400" stop="20250914235000 -0400" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at Minnesota Vikings</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250914202000 -0400" stop="20250914235000 -0400" channel="nfl.MIN">
+    <title lang="en">Atlanta Falcons at Minnesota Vikings</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250915190000 -0400" stop="20250915223000 -0400" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Houston Texans</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250915190000 -0400" stop="20250915223000 -0400" channel="nfl.HOU">
+    <title lang="en">Tampa Bay Buccaneers at Houston Texans</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250915220000 -0400" stop="20250916013000 -0400" channel="nfl.LAC">
+    <title lang="en">Los Angeles Chargers at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250915220000 -0400" stop="20250916013000 -0400" channel="nfl.LV">
+    <title lang="en">Los Angeles Chargers at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 2</sub-title>
+    <desc lang="en">Week 2 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W02</episode-num>
+  </programme>
+  <programme start="20250918201500 -0400" stop="20250918234500 -0400" channel="nfl.MIA">
+    <title lang="en">Miami Dolphins at Buffalo Bills</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250918201500 -0400" stop="20250918234500 -0400" channel="nfl.BUF">
+    <title lang="en">Miami Dolphins at Buffalo Bills</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at Carolina Panthers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.CAR">
+    <title lang="en">Atlanta Falcons at Carolina Panthers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.GB">
+    <title lang="en">Green Bay Packers at Cleveland Browns</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.CLE">
+    <title lang="en">Green Bay Packers at Cleveland Browns</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.HOU">
+    <title lang="en">Houston Texans at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.JAX">
+    <title lang="en">Houston Texans at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.CIN">
+    <title lang="en">Cincinnati Bengals at Minnesota Vikings</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.MIN">
+    <title lang="en">Cincinnati Bengals at Minnesota Vikings</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at New England Patriots</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.NE">
+    <title lang="en">Pittsburgh Steelers at New England Patriots</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.PHI">
+    <title lang="en">Los Angeles Rams at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.NYJ">
+    <title lang="en">New York Jets at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.TB">
+    <title lang="en">New York Jets at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.IND">
+    <title lang="en">Indianapolis Colts at Tennessee Titans</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.TEN">
+    <title lang="en">Indianapolis Colts at Tennessee Titans</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at Washington Commanders</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921130000 -0400" stop="20250921163000 -0400" channel="nfl.WAS">
+    <title lang="en">Las Vegas Raiders at Washington Commanders</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921160500 -0400" stop="20250921193500 -0400" channel="nfl.DEN">
+    <title lang="en">Denver Broncos at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921160500 -0400" stop="20250921193500 -0400" channel="nfl.LAC">
+    <title lang="en">Denver Broncos at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921160500 -0400" stop="20250921193500 -0400" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Seattle Seahawks</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921160500 -0400" stop="20250921193500 -0400" channel="nfl.SEA">
+    <title lang="en">New Orleans Saints at Seattle Seahawks</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921162500 -0400" stop="20250921195500 -0400" channel="nfl.DAL">
+    <title lang="en">Dallas Cowboys at Chicago Bears</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921162500 -0400" stop="20250921195500 -0400" channel="nfl.CHI">
+    <title lang="en">Dallas Cowboys at Chicago Bears</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921162500 -0400" stop="20250921195500 -0400" channel="nfl.ARI">
+    <title lang="en">Arizona Cardinals at San Francisco 49ers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921162500 -0400" stop="20250921195500 -0400" channel="nfl.SF">
+    <title lang="en">Arizona Cardinals at San Francisco 49ers</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921202000 -0400" stop="20250921235000 -0400" channel="nfl.KC">
+    <title lang="en">Kansas City Chiefs at New York Giants</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250921202000 -0400" stop="20250921235000 -0400" channel="nfl.NYG">
+    <title lang="en">Kansas City Chiefs at New York Giants</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250922201500 -0400" stop="20250922234500 -0400" channel="nfl.DET">
+    <title lang="en">Detroit Lions at Baltimore Ravens</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250922201500 -0400" stop="20250922234500 -0400" channel="nfl.BAL">
+    <title lang="en">Detroit Lions at Baltimore Ravens</title>
+    <sub-title lang="en">Week 3</sub-title>
+    <desc lang="en">Week 3 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W03</episode-num>
+  </programme>
+  <programme start="20250925201500 -0400" stop="20250925234500 -0400" channel="nfl.SEA">
+    <title lang="en">Seattle Seahawks at Arizona Cardinals</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250925201500 -0400" stop="20250925234500 -0400" channel="nfl.ARI">
+    <title lang="en">Seattle Seahawks at Arizona Cardinals</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928093000 -0400" stop="20250928130000 -0400" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings vs Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: NFLN | Neutral site: Dublin</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928093000 -0400" stop="20250928130000 -0400" channel="nfl.PIT">
+    <title lang="en">Minnesota Vikings vs Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: NFLN | Neutral site: Dublin</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.WAS">
+    <title lang="en">Washington Commanders at Atlanta Falcons</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.ATL">
+    <title lang="en">Washington Commanders at Atlanta Falcons</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Buffalo Bills</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.BUF">
+    <title lang="en">New Orleans Saints at Buffalo Bills</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.CLE">
+    <title lang="en">Cleveland Browns at Detroit Lions</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.DET">
+    <title lang="en">Cleveland Browns at Detroit Lions</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.TEN">
+    <title lang="en">Tennessee Titans at Houston Texans</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.HOU">
+    <title lang="en">Tennessee Titans at Houston Texans</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at New England Patriots</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.NE">
+    <title lang="en">Carolina Panthers at New England Patriots</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.LAC">
+    <title lang="en">Los Angeles Chargers at New York Giants</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.NYG">
+    <title lang="en">Los Angeles Chargers at New York Giants</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928130000 -0400" stop="20250928163000 -0400" channel="nfl.TB">
+    <title lang="en">Philadelphia Eagles at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928160500 -0400" stop="20250928193500 -0400" channel="nfl.IND">
+    <title lang="en">Indianapolis Colts at Los Angeles Rams</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928160500 -0400" stop="20250928193500 -0400" channel="nfl.LAR">
+    <title lang="en">Indianapolis Colts at Los Angeles Rams</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928160500 -0400" stop="20250928193500 -0400" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at San Francisco 49ers</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928160500 -0400" stop="20250928193500 -0400" channel="nfl.SF">
+    <title lang="en">Jacksonville Jaguars at San Francisco 49ers</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928162500 -0400" stop="20250928195500 -0400" channel="nfl.BAL">
+    <title lang="en">Baltimore Ravens at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928162500 -0400" stop="20250928195500 -0400" channel="nfl.KC">
+    <title lang="en">Baltimore Ravens at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928162500 -0400" stop="20250928195500 -0400" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928162500 -0400" stop="20250928195500 -0400" channel="nfl.LV">
+    <title lang="en">Chicago Bears at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928202000 -0400" stop="20250928235000 -0400" channel="nfl.GB">
+    <title lang="en">Green Bay Packers at Dallas Cowboys</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250928202000 -0400" stop="20250928235000 -0400" channel="nfl.DAL">
+    <title lang="en">Green Bay Packers at Dallas Cowboys</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250929191500 -0400" stop="20250929224500 -0400" channel="nfl.NYJ">
+    <title lang="en">New York Jets at Miami Dolphins</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250929191500 -0400" stop="20250929224500 -0400" channel="nfl.MIA">
+    <title lang="en">New York Jets at Miami Dolphins</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250929201500 -0400" stop="20250929234500 -0400" channel="nfl.CIN">
+    <title lang="en">Cincinnati Bengals at Denver Broncos</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20250929201500 -0400" stop="20250929234500 -0400" channel="nfl.DEN">
+    <title lang="en">Cincinnati Bengals at Denver Broncos</title>
+    <sub-title lang="en">Week 4</sub-title>
+    <desc lang="en">Week 4 | TV: ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W04</episode-num>
+  </programme>
+  <programme start="20251002201500 -0400" stop="20251002234500 -0400" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at Los Angeles Rams</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251002201500 -0400" stop="20251002234500 -0400" channel="nfl.LAR">
+    <title lang="en">San Francisco 49ers at Los Angeles Rams</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005093000 -0400" stop="20251005130000 -0400" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings vs Cleveland Browns</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: NFLN | Neutral site: Tottenham</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005093000 -0400" stop="20251005130000 -0400" channel="nfl.CLE">
+    <title lang="en">Minnesota Vikings vs Cleveland Browns</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: NFLN | Neutral site: Tottenham</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.HOU">
+    <title lang="en">Houston Texans at Baltimore Ravens</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.BAL">
+    <title lang="en">Houston Texans at Baltimore Ravens</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.MIA">
+    <title lang="en">Miami Dolphins at Carolina Panthers</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.CAR">
+    <title lang="en">Miami Dolphins at Carolina Panthers</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at Indianapolis Colts</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.IND">
+    <title lang="en">Las Vegas Raiders at Indianapolis Colts</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.NYG">
+    <title lang="en">New York Giants at New Orleans Saints</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.NO">
+    <title lang="en">New York Giants at New Orleans Saints</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.DAL">
+    <title lang="en">Dallas Cowboys at New York Jets</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.NYJ">
+    <title lang="en">Dallas Cowboys at New York Jets</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.DEN">
+    <title lang="en">Denver Broncos at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005130000 -0400" stop="20251005163000 -0400" channel="nfl.PHI">
+    <title lang="en">Denver Broncos at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005160500 -0400" stop="20251005193500 -0400" channel="nfl.TEN">
+    <title lang="en">Tennessee Titans at Arizona Cardinals</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005160500 -0400" stop="20251005193500 -0400" channel="nfl.ARI">
+    <title lang="en">Tennessee Titans at Arizona Cardinals</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005160500 -0400" stop="20251005193500 -0400" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Seattle Seahawks</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005160500 -0400" stop="20251005193500 -0400" channel="nfl.SEA">
+    <title lang="en">Tampa Bay Buccaneers at Seattle Seahawks</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005162500 -0400" stop="20251005195500 -0400" channel="nfl.DET">
+    <title lang="en">Detroit Lions at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005162500 -0400" stop="20251005195500 -0400" channel="nfl.CIN">
+    <title lang="en">Detroit Lions at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005162500 -0400" stop="20251005195500 -0400" channel="nfl.WAS">
+    <title lang="en">Washington Commanders at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005162500 -0400" stop="20251005195500 -0400" channel="nfl.LAC">
+    <title lang="en">Washington Commanders at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005202000 -0400" stop="20251005235000 -0400" channel="nfl.NE">
+    <title lang="en">New England Patriots at Buffalo Bills</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251005202000 -0400" stop="20251005235000 -0400" channel="nfl.BUF">
+    <title lang="en">New England Patriots at Buffalo Bills</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251006201500 -0400" stop="20251006234500 -0400" channel="nfl.KC">
+    <title lang="en">Kansas City Chiefs at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251006201500 -0400" stop="20251006234500 -0400" channel="nfl.JAX">
+    <title lang="en">Kansas City Chiefs at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 5</sub-title>
+    <desc lang="en">Week 5 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W05</episode-num>
+  </programme>
+  <programme start="20251009201500 -0400" stop="20251009234500 -0400" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at New York Giants</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251009201500 -0400" stop="20251009234500 -0400" channel="nfl.NYG">
+    <title lang="en">Philadelphia Eagles at New York Giants</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012093000 -0400" stop="20251012130000 -0400" channel="nfl.DEN">
+    <title lang="en">Denver Broncos vs New York Jets</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: NFLN | Neutral site: Tottenham</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012093000 -0400" stop="20251012130000 -0400" channel="nfl.NYJ">
+    <title lang="en">Denver Broncos vs New York Jets</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: NFLN | Neutral site: Tottenham</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at Baltimore Ravens</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.BAL">
+    <title lang="en">Los Angeles Rams at Baltimore Ravens</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.DAL">
+    <title lang="en">Dallas Cowboys at Carolina Panthers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.CAR">
+    <title lang="en">Dallas Cowboys at Carolina Panthers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.ARI">
+    <title lang="en">Arizona Cardinals at Indianapolis Colts</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.IND">
+    <title lang="en">Arizona Cardinals at Indianapolis Colts</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.SEA">
+    <title lang="en">Seattle Seahawks at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.JAX">
+    <title lang="en">Seattle Seahawks at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.LAC">
+    <title lang="en">Los Angeles Chargers at Miami Dolphins</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.MIA">
+    <title lang="en">Los Angeles Chargers at Miami Dolphins</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.NE">
+    <title lang="en">New England Patriots at New Orleans Saints</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.NO">
+    <title lang="en">New England Patriots at New Orleans Saints</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.CLE">
+    <title lang="en">Cleveland Browns at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012130000 -0400" stop="20251012163000 -0400" channel="nfl.PIT">
+    <title lang="en">Cleveland Browns at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012160500 -0400" stop="20251012193500 -0400" channel="nfl.TEN">
+    <title lang="en">Tennessee Titans at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012160500 -0400" stop="20251012193500 -0400" channel="nfl.LV">
+    <title lang="en">Tennessee Titans at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012162500 -0400" stop="20251012195500 -0400" channel="nfl.CIN">
+    <title lang="en">Cincinnati Bengals at Green Bay Packers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012162500 -0400" stop="20251012195500 -0400" channel="nfl.GB">
+    <title lang="en">Cincinnati Bengals at Green Bay Packers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012162500 -0400" stop="20251012195500 -0400" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012162500 -0400" stop="20251012195500 -0400" channel="nfl.TB">
+    <title lang="en">San Francisco 49ers at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012202000 -0400" stop="20251012235000 -0400" channel="nfl.DET">
+    <title lang="en">Detroit Lions at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251012202000 -0400" stop="20251012235000 -0400" channel="nfl.KC">
+    <title lang="en">Detroit Lions at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251013191500 -0400" stop="20251013224500 -0400" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at Atlanta Falcons</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251013191500 -0400" stop="20251013224500 -0400" channel="nfl.ATL">
+    <title lang="en">Buffalo Bills at Atlanta Falcons</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251013201500 -0400" stop="20251013234500 -0400" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Washington Commanders</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251013201500 -0400" stop="20251013234500 -0400" channel="nfl.WAS">
+    <title lang="en">Chicago Bears at Washington Commanders</title>
+    <sub-title lang="en">Week 6</sub-title>
+    <desc lang="en">Week 6 | TV: ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W06</episode-num>
+  </programme>
+  <programme start="20251016201500 -0400" stop="20251016234500 -0400" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251016201500 -0400" stop="20251016234500 -0400" channel="nfl.CIN">
+    <title lang="en">Pittsburgh Steelers at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Chicago Bears</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.CHI">
+    <title lang="en">New Orleans Saints at Chicago Bears</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.MIA">
+    <title lang="en">Miami Dolphins at Cleveland Browns</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.CLE">
+    <title lang="en">Miami Dolphins at Cleveland Browns</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.KC">
+    <title lang="en">Las Vegas Raiders at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Minnesota Vikings</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.MIN">
+    <title lang="en">Philadelphia Eagles at Minnesota Vikings</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at New York Jets</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.NYJ">
+    <title lang="en">Carolina Panthers at New York Jets</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.NE">
+    <title lang="en">New England Patriots at Tennessee Titans</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019130000 -0400" stop="20251019163000 -0400" channel="nfl.TEN">
+    <title lang="en">New England Patriots at Tennessee Titans</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019160500 -0400" stop="20251019193500 -0400" channel="nfl.NYG">
+    <title lang="en">New York Giants at Denver Broncos</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019160500 -0400" stop="20251019193500 -0400" channel="nfl.DEN">
+    <title lang="en">New York Giants at Denver Broncos</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019160500 -0400" stop="20251019193500 -0400" channel="nfl.IND">
+    <title lang="en">Indianapolis Colts at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019160500 -0400" stop="20251019193500 -0400" channel="nfl.LAC">
+    <title lang="en">Indianapolis Colts at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019162500 -0400" stop="20251019195500 -0400" channel="nfl.GB">
+    <title lang="en">Green Bay Packers at Arizona Cardinals</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019162500 -0400" stop="20251019195500 -0400" channel="nfl.ARI">
+    <title lang="en">Green Bay Packers at Arizona Cardinals</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019162500 -0400" stop="20251019195500 -0400" channel="nfl.WAS">
+    <title lang="en">Washington Commanders at Dallas Cowboys</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019162500 -0400" stop="20251019195500 -0400" channel="nfl.DAL">
+    <title lang="en">Washington Commanders at Dallas Cowboys</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019202000 -0400" stop="20251019235000 -0400" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at San Francisco 49ers</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251019202000 -0400" stop="20251019235000 -0400" channel="nfl.SF">
+    <title lang="en">Atlanta Falcons at San Francisco 49ers</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251020190000 -0400" stop="20251020223000 -0400" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Detroit Lions</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251020190000 -0400" stop="20251020223000 -0400" channel="nfl.DET">
+    <title lang="en">Tampa Bay Buccaneers at Detroit Lions</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251020220000 -0400" stop="20251021013000 -0400" channel="nfl.HOU">
+    <title lang="en">Houston Texans at Seattle Seahawks</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: ESPN+</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251020220000 -0400" stop="20251021013000 -0400" channel="nfl.SEA">
+    <title lang="en">Houston Texans at Seattle Seahawks</title>
+    <sub-title lang="en">Week 7</sub-title>
+    <desc lang="en">Week 7 | TV: ESPN+</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W07</episode-num>
+  </programme>
+  <programme start="20251023201500 -0400" stop="20251023234500 -0400" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251023201500 -0400" stop="20251023234500 -0400" channel="nfl.LAC">
+    <title lang="en">Minnesota Vikings at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.MIA">
+    <title lang="en">Miami Dolphins at Atlanta Falcons</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.ATL">
+    <title lang="en">Miami Dolphins at Atlanta Falcons</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Baltimore Ravens</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.BAL">
+    <title lang="en">Chicago Bears at Baltimore Ravens</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at Carolina Panthers</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.CAR">
+    <title lang="en">Buffalo Bills at Carolina Panthers</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.NYJ">
+    <title lang="en">New York Jets at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.CIN">
+    <title lang="en">New York Jets at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at Houston Texans</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.HOU">
+    <title lang="en">San Francisco 49ers at Houston Texans</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.CLE">
+    <title lang="en">Cleveland Browns at New England Patriots</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.NE">
+    <title lang="en">Cleveland Browns at New England Patriots</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.NYG">
+    <title lang="en">New York Giants at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026130000 -0400" stop="20251026163000 -0400" channel="nfl.PHI">
+    <title lang="en">New York Giants at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026160500 -0400" stop="20251026193500 -0400" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at New Orleans Saints</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026160500 -0400" stop="20251026193500 -0400" channel="nfl.NO">
+    <title lang="en">Tampa Bay Buccaneers at New Orleans Saints</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026162500 -0400" stop="20251026195500 -0400" channel="nfl.DAL">
+    <title lang="en">Dallas Cowboys at Denver Broncos</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026162500 -0400" stop="20251026195500 -0400" channel="nfl.DEN">
+    <title lang="en">Dallas Cowboys at Denver Broncos</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026162500 -0400" stop="20251026195500 -0400" channel="nfl.TEN">
+    <title lang="en">Tennessee Titans at Indianapolis Colts</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026162500 -0400" stop="20251026195500 -0400" channel="nfl.IND">
+    <title lang="en">Tennessee Titans at Indianapolis Colts</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026202000 -0400" stop="20251026235000 -0400" channel="nfl.GB">
+    <title lang="en">Green Bay Packers at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251026202000 -0400" stop="20251026235000 -0400" channel="nfl.PIT">
+    <title lang="en">Green Bay Packers at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251027201500 -0400" stop="20251027234500 -0400" channel="nfl.WAS">
+    <title lang="en">Washington Commanders at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251027201500 -0400" stop="20251027234500 -0400" channel="nfl.KC">
+    <title lang="en">Washington Commanders at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 8</sub-title>
+    <desc lang="en">Week 8 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W08</episode-num>
+  </programme>
+  <programme start="20251030201500 -0400" stop="20251030234500 -0400" channel="nfl.BAL">
+    <title lang="en">Baltimore Ravens at Miami Dolphins</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251030201500 -0400" stop="20251030234500 -0400" channel="nfl.MIA">
+    <title lang="en">Baltimore Ravens at Miami Dolphins</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.CIN">
+    <title lang="en">Chicago Bears at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings at Detroit Lions</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.DET">
+    <title lang="en">Minnesota Vikings at Detroit Lions</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at Green Bay Packers</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.GB">
+    <title lang="en">Carolina Panthers at Green Bay Packers</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.DEN">
+    <title lang="en">Denver Broncos at Houston Texans</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.HOU">
+    <title lang="en">Denver Broncos at Houston Texans</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at New England Patriots</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.NE">
+    <title lang="en">Atlanta Falcons at New England Patriots</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at New York Giants</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.NYG">
+    <title lang="en">San Francisco 49ers at New York Giants</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.IND">
+    <title lang="en">Indianapolis Colts at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.PIT">
+    <title lang="en">Indianapolis Colts at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.LAC">
+    <title lang="en">Los Angeles Chargers at Tennessee Titans</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102130000 -0500" stop="20251102163000 -0500" channel="nfl.TEN">
+    <title lang="en">Los Angeles Chargers at Tennessee Titans</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102160500 -0500" stop="20251102193500 -0500" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Los Angeles Rams</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102160500 -0500" stop="20251102193500 -0500" channel="nfl.LAR">
+    <title lang="en">New Orleans Saints at Los Angeles Rams</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102160500 -0500" stop="20251102193500 -0500" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102160500 -0500" stop="20251102193500 -0500" channel="nfl.LV">
+    <title lang="en">Jacksonville Jaguars at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102162500 -0500" stop="20251102195500 -0500" channel="nfl.KC">
+    <title lang="en">Kansas City Chiefs at Buffalo Bills</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102162500 -0500" stop="20251102195500 -0500" channel="nfl.BUF">
+    <title lang="en">Kansas City Chiefs at Buffalo Bills</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102202000 -0500" stop="20251102235000 -0500" channel="nfl.SEA">
+    <title lang="en">Seattle Seahawks at Washington Commanders</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251102202000 -0500" stop="20251102235000 -0500" channel="nfl.WAS">
+    <title lang="en">Seattle Seahawks at Washington Commanders</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251103201500 -0500" stop="20251103234500 -0500" channel="nfl.ARI">
+    <title lang="en">Arizona Cardinals at Dallas Cowboys</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251103201500 -0500" stop="20251103234500 -0500" channel="nfl.DAL">
+    <title lang="en">Arizona Cardinals at Dallas Cowboys</title>
+    <sub-title lang="en">Week 9</sub-title>
+    <desc lang="en">Week 9 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W09</episode-num>
+  </programme>
+  <programme start="20251106201500 -0500" stop="20251106234500 -0500" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at Denver Broncos</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251106201500 -0500" stop="20251106234500 -0500" channel="nfl.DEN">
+    <title lang="en">Las Vegas Raiders at Denver Broncos</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109093000 -0500" stop="20251109130000 -0500" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons vs Indianapolis Colts</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: NFLN | Neutral site: Berlin</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109093000 -0500" stop="20251109130000 -0500" channel="nfl.IND">
+    <title lang="en">Atlanta Falcons vs Indianapolis Colts</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: NFLN | Neutral site: Berlin</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Carolina Panthers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.CAR">
+    <title lang="en">New Orleans Saints at Carolina Panthers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.NYG">
+    <title lang="en">New York Giants at Chicago Bears</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.CHI">
+    <title lang="en">New York Giants at Chicago Bears</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at Houston Texans</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.HOU">
+    <title lang="en">Jacksonville Jaguars at Houston Texans</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at Miami Dolphins</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.MIA">
+    <title lang="en">Buffalo Bills at Miami Dolphins</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.BAL">
+    <title lang="en">Baltimore Ravens at Minnesota Vikings</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.MIN">
+    <title lang="en">Baltimore Ravens at Minnesota Vikings</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.CLE">
+    <title lang="en">Cleveland Browns at New York Jets</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.NYJ">
+    <title lang="en">Cleveland Browns at New York Jets</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.NE">
+    <title lang="en">New England Patriots at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109130000 -0500" stop="20251109163000 -0500" channel="nfl.TB">
+    <title lang="en">New England Patriots at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109160500 -0500" stop="20251109193500 -0500" channel="nfl.ARI">
+    <title lang="en">Arizona Cardinals at Seattle Seahawks</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109160500 -0500" stop="20251109193500 -0500" channel="nfl.SEA">
+    <title lang="en">Arizona Cardinals at Seattle Seahawks</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109162500 -0500" stop="20251109195500 -0500" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at San Francisco 49ers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109162500 -0500" stop="20251109195500 -0500" channel="nfl.SF">
+    <title lang="en">Los Angeles Rams at San Francisco 49ers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109162500 -0500" stop="20251109195500 -0500" channel="nfl.DET">
+    <title lang="en">Detroit Lions at Washington Commanders</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109162500 -0500" stop="20251109195500 -0500" channel="nfl.WAS">
+    <title lang="en">Detroit Lions at Washington Commanders</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109202000 -0500" stop="20251109235000 -0500" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251109202000 -0500" stop="20251109235000 -0500" channel="nfl.LAC">
+    <title lang="en">Pittsburgh Steelers at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251110201500 -0500" stop="20251110234500 -0500" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Green Bay Packers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251110201500 -0500" stop="20251110234500 -0500" channel="nfl.GB">
+    <title lang="en">Philadelphia Eagles at Green Bay Packers</title>
+    <sub-title lang="en">Week 10</sub-title>
+    <desc lang="en">Week 10 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W10</episode-num>
+  </programme>
+  <programme start="20251113201500 -0500" stop="20251113234500 -0500" channel="nfl.NYJ">
+    <title lang="en">New York Jets at New England Patriots</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251113201500 -0500" stop="20251113234500 -0500" channel="nfl.NE">
+    <title lang="en">New York Jets at New England Patriots</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116093000 -0500" stop="20251116130000 -0500" channel="nfl.WAS">
+    <title lang="en">Washington Commanders vs Miami Dolphins</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: NFLN | Neutral site: Madrid</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116093000 -0500" stop="20251116130000 -0500" channel="nfl.MIA">
+    <title lang="en">Washington Commanders vs Miami Dolphins</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: NFLN | Neutral site: Madrid</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at Atlanta Falcons</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.ATL">
+    <title lang="en">Carolina Panthers at Atlanta Falcons</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Buffalo Bills</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.BUF">
+    <title lang="en">Tampa Bay Buccaneers at Buffalo Bills</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.LAC">
+    <title lang="en">Los Angeles Chargers at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.JAX">
+    <title lang="en">Los Angeles Chargers at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Minnesota Vikings</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.MIN">
+    <title lang="en">Chicago Bears at Minnesota Vikings</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.GB">
+    <title lang="en">Green Bay Packers at New York Giants</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.NYG">
+    <title lang="en">Green Bay Packers at New York Giants</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.CIN">
+    <title lang="en">Cincinnati Bengals at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.PIT">
+    <title lang="en">Cincinnati Bengals at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.HOU">
+    <title lang="en">Houston Texans at Tennessee Titans</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116130000 -0500" stop="20251116163000 -0500" channel="nfl.TEN">
+    <title lang="en">Houston Texans at Tennessee Titans</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116160500 -0500" stop="20251116193500 -0500" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at Arizona Cardinals</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116160500 -0500" stop="20251116193500 -0500" channel="nfl.ARI">
+    <title lang="en">San Francisco 49ers at Arizona Cardinals</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116160500 -0500" stop="20251116193500 -0500" channel="nfl.SEA">
+    <title lang="en">Seattle Seahawks at Los Angeles Rams</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116160500 -0500" stop="20251116193500 -0500" channel="nfl.LAR">
+    <title lang="en">Seattle Seahawks at Los Angeles Rams</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116162500 -0500" stop="20251116195500 -0500" channel="nfl.BAL">
+    <title lang="en">Baltimore Ravens at Cleveland Browns</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116162500 -0500" stop="20251116195500 -0500" channel="nfl.CLE">
+    <title lang="en">Baltimore Ravens at Cleveland Browns</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116162500 -0500" stop="20251116195500 -0500" channel="nfl.KC">
+    <title lang="en">Kansas City Chiefs at Denver Broncos</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116162500 -0500" stop="20251116195500 -0500" channel="nfl.DEN">
+    <title lang="en">Kansas City Chiefs at Denver Broncos</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116202000 -0500" stop="20251116235000 -0500" channel="nfl.DET">
+    <title lang="en">Detroit Lions at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251116202000 -0500" stop="20251116235000 -0500" channel="nfl.PHI">
+    <title lang="en">Detroit Lions at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251117201500 -0500" stop="20251117234500 -0500" channel="nfl.DAL">
+    <title lang="en">Dallas Cowboys at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251117201500 -0500" stop="20251117234500 -0500" channel="nfl.LV">
+    <title lang="en">Dallas Cowboys at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 11</sub-title>
+    <desc lang="en">Week 11 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W11</episode-num>
+  </programme>
+  <programme start="20251120201500 -0500" stop="20251120234500 -0500" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at Houston Texans</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251120201500 -0500" stop="20251120234500 -0500" channel="nfl.HOU">
+    <title lang="en">Buffalo Bills at Houston Texans</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.NYJ">
+    <title lang="en">New York Jets at Baltimore Ravens</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.BAL">
+    <title lang="en">New York Jets at Baltimore Ravens</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at Chicago Bears</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.CHI">
+    <title lang="en">Pittsburgh Steelers at Chicago Bears</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.NE">
+    <title lang="en">New England Patriots at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.CIN">
+    <title lang="en">New England Patriots at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.NYG">
+    <title lang="en">New York Giants at Detroit Lions</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.DET">
+    <title lang="en">New York Giants at Detroit Lions</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings at Green Bay Packers</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.GB">
+    <title lang="en">Minnesota Vikings at Green Bay Packers</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.IND">
+    <title lang="en">Indianapolis Colts at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.KC">
+    <title lang="en">Indianapolis Colts at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.SEA">
+    <title lang="en">Seattle Seahawks at Tennessee Titans</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123130000 -0500" stop="20251123163000 -0500" channel="nfl.TEN">
+    <title lang="en">Seattle Seahawks at Tennessee Titans</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123160500 -0500" stop="20251123193500 -0500" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at Arizona Cardinals</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123160500 -0500" stop="20251123193500 -0500" channel="nfl.ARI">
+    <title lang="en">Jacksonville Jaguars at Arizona Cardinals</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123160500 -0500" stop="20251123193500 -0500" channel="nfl.CLE">
+    <title lang="en">Cleveland Browns at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123160500 -0500" stop="20251123193500 -0500" channel="nfl.LV">
+    <title lang="en">Cleveland Browns at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123162500 -0500" stop="20251123195500 -0500" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Dallas Cowboys</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123162500 -0500" stop="20251123195500 -0500" channel="nfl.DAL">
+    <title lang="en">Philadelphia Eagles at Dallas Cowboys</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123162500 -0500" stop="20251123195500 -0500" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at New Orleans Saints</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123162500 -0500" stop="20251123195500 -0500" channel="nfl.NO">
+    <title lang="en">Atlanta Falcons at New Orleans Saints</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123202000 -0500" stop="20251123235000 -0500" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Los Angeles Rams</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251123202000 -0500" stop="20251123235000 -0500" channel="nfl.LAR">
+    <title lang="en">Tampa Bay Buccaneers at Los Angeles Rams</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251124201500 -0500" stop="20251124234500 -0500" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at San Francisco 49ers</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251124201500 -0500" stop="20251124234500 -0500" channel="nfl.SF">
+    <title lang="en">Carolina Panthers at San Francisco 49ers</title>
+    <sub-title lang="en">Week 12</sub-title>
+    <desc lang="en">Week 12 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W12</episode-num>
+  </programme>
+  <programme start="20251128150000 -0500" stop="20251128183000 -0500" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251128150000 -0500" stop="20251128183000 -0500" channel="nfl.PHI">
+    <title lang="en">Chicago Bears at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at Carolina Panthers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.CAR">
+    <title lang="en">Los Angeles Rams at Carolina Panthers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at Cleveland Browns</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.CLE">
+    <title lang="en">San Francisco 49ers at Cleveland Browns</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.HOU">
+    <title lang="en">Houston Texans at Indianapolis Colts</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.IND">
+    <title lang="en">Houston Texans at Indianapolis Colts</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Miami Dolphins</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.MIA">
+    <title lang="en">New Orleans Saints at Miami Dolphins</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at New York Jets</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.NYJ">
+    <title lang="en">Atlanta Falcons at New York Jets</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.ARI">
+    <title lang="en">Arizona Cardinals at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.TB">
+    <title lang="en">Arizona Cardinals at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at Tennessee Titans</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130130000 -0500" stop="20251130163000 -0500" channel="nfl.TEN">
+    <title lang="en">Jacksonville Jaguars at Tennessee Titans</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130160500 -0500" stop="20251130193500 -0500" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings at Seattle Seahawks</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130160500 -0500" stop="20251130193500 -0500" channel="nfl.SEA">
+    <title lang="en">Minnesota Vikings at Seattle Seahawks</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130162500 -0500" stop="20251130195500 -0500" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130162500 -0500" stop="20251130195500 -0500" channel="nfl.LAC">
+    <title lang="en">Las Vegas Raiders at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130162500 -0500" stop="20251130195500 -0500" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130162500 -0500" stop="20251130195500 -0500" channel="nfl.PIT">
+    <title lang="en">Buffalo Bills at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130202000 -0500" stop="20251130235000 -0500" channel="nfl.DEN">
+    <title lang="en">Denver Broncos at Washington Commanders</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251130202000 -0500" stop="20251130235000 -0500" channel="nfl.WAS">
+    <title lang="en">Denver Broncos at Washington Commanders</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251201201500 -0500" stop="20251201234500 -0500" channel="nfl.NYG">
+    <title lang="en">New York Giants at New England Patriots</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251201201500 -0500" stop="20251201234500 -0500" channel="nfl.NE">
+    <title lang="en">New York Giants at New England Patriots</title>
+    <sub-title lang="en">Week 13</sub-title>
+    <desc lang="en">Week 13 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W13</episode-num>
+  </programme>
+  <programme start="20251204201500 -0500" stop="20251204234500 -0500" channel="nfl.DAL">
+    <title lang="en">Dallas Cowboys at Detroit Lions</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251204201500 -0500" stop="20251204234500 -0500" channel="nfl.DET">
+    <title lang="en">Dallas Cowboys at Detroit Lions</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.SEA">
+    <title lang="en">Seattle Seahawks at Atlanta Falcons</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.ATL">
+    <title lang="en">Seattle Seahawks at Atlanta Falcons</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at Baltimore Ravens</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.BAL">
+    <title lang="en">Pittsburgh Steelers at Baltimore Ravens</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.CIN">
+    <title lang="en">Cincinnati Bengals at Buffalo Bills</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.BUF">
+    <title lang="en">Cincinnati Bengals at Buffalo Bills</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.TEN">
+    <title lang="en">Tennessee Titans at Cleveland Browns</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.CLE">
+    <title lang="en">Tennessee Titans at Cleveland Browns</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.IND">
+    <title lang="en">Indianapolis Colts at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.JAX">
+    <title lang="en">Indianapolis Colts at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.WAS">
+    <title lang="en">Washington Commanders at Minnesota Vikings</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.MIN">
+    <title lang="en">Washington Commanders at Minnesota Vikings</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.MIA">
+    <title lang="en">Miami Dolphins at New York Jets</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.NYJ">
+    <title lang="en">Miami Dolphins at New York Jets</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207130000 -0500" stop="20251207163000 -0500" channel="nfl.TB">
+    <title lang="en">New Orleans Saints at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207160500 -0500" stop="20251207193500 -0500" channel="nfl.DEN">
+    <title lang="en">Denver Broncos at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207160500 -0500" stop="20251207193500 -0500" channel="nfl.LV">
+    <title lang="en">Denver Broncos at Las Vegas Raiders</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207162500 -0500" stop="20251207195500 -0500" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at Arizona Cardinals</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207162500 -0500" stop="20251207195500 -0500" channel="nfl.ARI">
+    <title lang="en">Los Angeles Rams at Arizona Cardinals</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207162500 -0500" stop="20251207195500 -0500" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at Green Bay Packers</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207162500 -0500" stop="20251207195500 -0500" channel="nfl.GB">
+    <title lang="en">Chicago Bears at Green Bay Packers</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207202000 -0500" stop="20251207235000 -0500" channel="nfl.HOU">
+    <title lang="en">Houston Texans at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251207202000 -0500" stop="20251207235000 -0500" channel="nfl.KC">
+    <title lang="en">Houston Texans at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251208201500 -0500" stop="20251208234500 -0500" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251208201500 -0500" stop="20251208234500 -0500" channel="nfl.LAC">
+    <title lang="en">Philadelphia Eagles at Los Angeles Chargers</title>
+    <sub-title lang="en">Week 14</sub-title>
+    <desc lang="en">Week 14 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W14</episode-num>
+  </programme>
+  <programme start="20251211201500 -0500" stop="20251211234500 -0500" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251211201500 -0500" stop="20251211234500 -0500" channel="nfl.TB">
+    <title lang="en">Atlanta Falcons at Tampa Bay Buccaneers</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.CLE">
+    <title lang="en">Cleveland Browns at Chicago Bears</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.CHI">
+    <title lang="en">Cleveland Browns at Chicago Bears</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.BAL">
+    <title lang="en">Baltimore Ravens at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.CIN">
+    <title lang="en">Baltimore Ravens at Cincinnati Bengals</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.ARI">
+    <title lang="en">Arizona Cardinals at Houston Texans</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.HOU">
+    <title lang="en">Arizona Cardinals at Houston Texans</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.NYJ">
+    <title lang="en">New York Jets at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.JAX">
+    <title lang="en">New York Jets at Jacksonville Jaguars</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.LAC">
+    <title lang="en">Los Angeles Chargers at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.KC">
+    <title lang="en">Los Angeles Chargers at Kansas City Chiefs</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at New England Patriots</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.NE">
+    <title lang="en">Buffalo Bills at New England Patriots</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.WAS">
+    <title lang="en">Washington Commanders at New York Giants</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.NYG">
+    <title lang="en">Washington Commanders at New York Giants</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214130000 -0500" stop="20251214163000 -0500" channel="nfl.PHI">
+    <title lang="en">Las Vegas Raiders at Philadelphia Eagles</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.GB">
+    <title lang="en">Green Bay Packers at Denver Broncos</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.DEN">
+    <title lang="en">Green Bay Packers at Denver Broncos</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.DET">
+    <title lang="en">Detroit Lions at Los Angeles Rams</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.LAR">
+    <title lang="en">Detroit Lions at Los Angeles Rams</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.CAR">
+    <title lang="en">Carolina Panthers at New Orleans Saints</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.NO">
+    <title lang="en">Carolina Panthers at New Orleans Saints</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.IND">
+    <title lang="en">Indianapolis Colts at Seattle Seahawks</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.SEA">
+    <title lang="en">Indianapolis Colts at Seattle Seahawks</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.TEN">
+    <title lang="en">Tennessee Titans at San Francisco 49ers</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214162500 -0500" stop="20251214195500 -0500" channel="nfl.SF">
+    <title lang="en">Tennessee Titans at San Francisco 49ers</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214202000 -0500" stop="20251214235000 -0500" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings at Dallas Cowboys</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251214202000 -0500" stop="20251214235000 -0500" channel="nfl.DAL">
+    <title lang="en">Minnesota Vikings at Dallas Cowboys</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251215201500 -0500" stop="20251215234500 -0500" channel="nfl.MIA">
+    <title lang="en">Miami Dolphins at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251215201500 -0500" stop="20251215234500 -0500" channel="nfl.PIT">
+    <title lang="en">Miami Dolphins at Pittsburgh Steelers</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">Week 15 | TV: ESPN/ABC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W15</episode-num>
+  </programme>
+  <programme start="20251218201500 -0500" stop="20251218234500 -0500" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at Seattle Seahawks</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251218201500 -0500" stop="20251218234500 -0500" channel="nfl.SEA">
+    <title lang="en">Los Angeles Rams at Seattle Seahawks</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: Prime Video</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251220170000 -0500" stop="20251220203000 -0500" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Washington Commanders</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251220170000 -0500" stop="20251220203000 -0500" channel="nfl.WAS">
+    <title lang="en">Philadelphia Eagles at Washington Commanders</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251220202000 -0500" stop="20251220235000 -0500" channel="nfl.GB">
+    <title lang="en">Green Bay Packers at Chicago Bears</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251220202000 -0500" stop="20251220235000 -0500" channel="nfl.CHI">
+    <title lang="en">Green Bay Packers at Chicago Bears</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Carolina Panthers</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.CAR">
+    <title lang="en">Tampa Bay Buccaneers at Carolina Panthers</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.BUF">
+    <title lang="en">Buffalo Bills at Cleveland Browns</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.CLE">
+    <title lang="en">Buffalo Bills at Cleveland Browns</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.LAC">
+    <title lang="en">Los Angeles Chargers at Dallas Cowboys</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.DAL">
+    <title lang="en">Los Angeles Chargers at Dallas Cowboys</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.CIN">
+    <title lang="en">Cincinnati Bengals at Miami Dolphins</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.MIA">
+    <title lang="en">Cincinnati Bengals at Miami Dolphins</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.NYJ">
+    <title lang="en">New York Jets at New Orleans Saints</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.NO">
+    <title lang="en">New York Jets at New Orleans Saints</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.MIN">
+    <title lang="en">Minnesota Vikings at New York Giants</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.NYG">
+    <title lang="en">Minnesota Vikings at New York Giants</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.KC">
+    <title lang="en">Kansas City Chiefs at Tennessee Titans</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221130000 -0500" stop="20251221163000 -0500" channel="nfl.TEN">
+    <title lang="en">Kansas City Chiefs at Tennessee Titans</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221160500 -0500" stop="20251221193500 -0500" channel="nfl.ATL">
+    <title lang="en">Atlanta Falcons at Arizona Cardinals</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221160500 -0500" stop="20251221193500 -0500" channel="nfl.ARI">
+    <title lang="en">Atlanta Falcons at Arizona Cardinals</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221160500 -0500" stop="20251221193500 -0500" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at Denver Broncos</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221160500 -0500" stop="20251221193500 -0500" channel="nfl.DEN">
+    <title lang="en">Jacksonville Jaguars at Denver Broncos</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221162500 -0500" stop="20251221195500 -0500" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at Detroit Lions</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221162500 -0500" stop="20251221195500 -0500" channel="nfl.DET">
+    <title lang="en">Pittsburgh Steelers at Detroit Lions</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221162500 -0500" stop="20251221195500 -0500" channel="nfl.LV">
+    <title lang="en">Las Vegas Raiders at Houston Texans</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221162500 -0500" stop="20251221195500 -0500" channel="nfl.HOU">
+    <title lang="en">Las Vegas Raiders at Houston Texans</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221202000 -0500" stop="20251221235000 -0500" channel="nfl.NE">
+    <title lang="en">New England Patriots at Baltimore Ravens</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251221202000 -0500" stop="20251221235000 -0500" channel="nfl.BAL">
+    <title lang="en">New England Patriots at Baltimore Ravens</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251222201500 -0500" stop="20251222234500 -0500" channel="nfl.SF">
+    <title lang="en">San Francisco 49ers at Indianapolis Colts</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251222201500 -0500" stop="20251222234500 -0500" channel="nfl.IND">
+    <title lang="en">San Francisco 49ers at Indianapolis Colts</title>
+    <sub-title lang="en">Week 16</sub-title>
+    <desc lang="en">Week 16 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W16</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.PIT">
+    <title lang="en">Pittsburgh Steelers at Cleveland Browns</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.CLE">
+    <title lang="en">Pittsburgh Steelers at Cleveland Browns</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.JAX">
+    <title lang="en">Jacksonville Jaguars at Indianapolis Colts</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.IND">
+    <title lang="en">Jacksonville Jaguars at Indianapolis Colts</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.TB">
+    <title lang="en">Tampa Bay Buccaneers at Miami Dolphins</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.MIA">
+    <title lang="en">Tampa Bay Buccaneers at Miami Dolphins</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.NE">
+    <title lang="en">New England Patriots at New York Jets</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.NYJ">
+    <title lang="en">New England Patriots at New York Jets</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.NO">
+    <title lang="en">New Orleans Saints at Tennessee Titans</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228130000 -0500" stop="20251228163000 -0500" channel="nfl.TEN">
+    <title lang="en">New Orleans Saints at Tennessee Titans</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: CBS</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228162500 -0500" stop="20251228195500 -0500" channel="nfl.PHI">
+    <title lang="en">Philadelphia Eagles at Buffalo Bills</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228162500 -0500" stop="20251228195500 -0500" channel="nfl.BUF">
+    <title lang="en">Philadelphia Eagles at Buffalo Bills</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: FOX</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228202000 -0500" stop="20251228235000 -0500" channel="nfl.CHI">
+    <title lang="en">Chicago Bears at San Francisco 49ers</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251228202000 -0500" stop="20251228235000 -0500" channel="nfl.SF">
+    <title lang="en">Chicago Bears at San Francisco 49ers</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: NBC</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251229201500 -0500" stop="20251229234500 -0500" channel="nfl.LAR">
+    <title lang="en">Los Angeles Rams at Atlanta Falcons</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+  <programme start="20251229201500 -0500" stop="20251229234500 -0500" channel="nfl.ATL">
+    <title lang="en">Los Angeles Rams at Atlanta Falcons</title>
+    <sub-title lang="en">Week 17</sub-title>
+    <desc lang="en">Week 17 | TV: ESPN</desc>
+    <category lang="en">Sports</category>
+    <episode-num system="onscreen">S2025W17</episode-num>
+  </programme>
+</tv>
